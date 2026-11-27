@@ -1,0 +1,12 @@
+{
+  "name": "J.A.R.V.I.S. — Real-Time AI Desktop Assistant",
+  "description": "A full-stack, real-time AI desktop assistant HUD powered by the Gemini Live API with native audio streaming, webcam and screen vision, function calling, and Google Search grounding.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

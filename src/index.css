@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-obsidian: #04070d;
+  --surface-panel: #08101c;
+  --surface-elevated: #0c1726;
+  --border-hud: #16324a;
+  --border-hud-bright: rgba(34, 211, 238, 0.42);
+  --accent-cyan: #22d3ee;
+  --accent-amber: #f59e0b;
+  --accent-emerald: #10b981;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: var(--bg-obsidian);
+    color: #e6f4f9;
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+  }
+}
+
+.hud-grid-bg {
+  background-color: #04070d;
+  background-image:
+    radial-gradient(circle at 50% 44%, rgba(14, 116, 144, 0.16) 0%, rgba(4, 7, 13, 0) 56%),
+    linear-gradient(rgba(34, 211, 238, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+  background-position: center center, -1px -1px, -1px -1px;
+}
+
+.hud-panel {
+  background: linear-gradient(180deg, rgba(9, 17, 29, 0.92) 0%, rgba(6, 12, 22, 0.94) 100%);
+  border: 1px solid rgba(22, 50, 74, 0.9);
+  box-shadow: inset 0 1px 0 rgba(34, 211, 238, 0.08);
+}
+
+.hud-command-glow {
+  box-shadow:
+    0 0 0 1px rgba(34, 211, 238, 0.38),
+    0 0 28px rgba(6, 182, 212, 0.16),
+    inset 0 1px 0 rgba(165, 243, 252, 0.14);
+}
+
+.hud-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.hud-scrollbar::-webkit-scrollbar-track {
+  background: rgba(8, 16, 28, 0.4);
+}
+
+.hud-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(34, 211, 238, 0.22);
+  border-radius: 9999px;
+}
+
+.hud-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.42);
+}
